@@ -1,0 +1,56 @@
+# Токены и конфиденциальные данные
+.env
+.env.local
+*.env
+
+# Базы данных
+*.json
+*.pkl
+*.db
+*.sqlite3
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Логи
+*.log
+logs/
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Файлы данных бота
+users_database.json
+ozon_categories.pkl
+ozon_categories_all.pkl
+user_categories.pkl
+viewed_categories.pkl
+
+# Директории для загрузок
+downloads/
+uploads/
